@@ -1,5 +1,7 @@
 # Release Notes
 
+← [Back to README](../README.md)
+
 ## Unreleased
 - (Add upcoming changes here)
 

@@ -1,5 +1,7 @@
 # Privacy (Plain English)
 
+← [Back to README](../README.md)
+
 In-Use-Inventory is designed to store your inventory information and, when enabled, sync it via iCloud/CloudKit.
 
 ## Data you enter

@@ -1,5 +1,7 @@
 # Troubleshooting
 
+← [Back to README](../README.md)
+
 ## Share / family sharing issues
 ### Symptoms
 - Another user can’t see shared items

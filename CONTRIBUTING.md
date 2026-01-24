@@ -1,5 +1,7 @@
 # Contributing
 
+← [Back to README](README.md)
+
 Thanks for helping improve In-Use-Inventory documentation and support materials.
 
 ## Quick rules
