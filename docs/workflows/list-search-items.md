@@ -1,5 +1,7 @@
 # Workflow: List/Search Items (by description, manufacturer, or UPC)
 
+← [Back to README](../../README.md)
+
 ## Goal
 Quickly find items by description or partial text, and optionally locate items by manufacturer info or UPC patterns.
 

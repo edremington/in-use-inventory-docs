@@ -1,5 +1,7 @@
 # Support
 
+← [Back to README](README.md)
+
 ## Best place to ask questions
 Use GitHub Discussions (recommended) for:
 - “How do I…?”

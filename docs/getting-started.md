@@ -1,5 +1,7 @@
 # Getting Started
 
+← [Back to README](../README.md)
+
 ## What the app does
 In-Use-Inventory helps you track items you own, where they are stored, and when items are actively “in use” so you can restock and reorder with confidence.
 

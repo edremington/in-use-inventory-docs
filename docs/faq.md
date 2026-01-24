@@ -1,5 +1,7 @@
 # FAQ
 
+← [Back to README](../README.md)
+
 ## Does my data sync across my devices?
 If you use the same iCloud account on multiple devices, your data should sync based on the app’s iCloud/CloudKit configuration.
 

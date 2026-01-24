@@ -1,5 +1,7 @@
 # Workflow: Items by Location (inventory and printing)
 
+← [Back to README](../../README.md)
+
 ## Goal
 Inventory a particular location and optionally print/export a list for that location.
 
