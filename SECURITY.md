@@ -28,15 +28,5 @@ GitHub will open a private draft advisory visible only to repository maintainers
 - We’ll work with you privately to validate the report and coordinate a fix.
 - Please avoid public disclosure until a fix is available or a coordinated disclosure date is agreed.
 
-### Optional: Encrypted details
-If you prefer to send sensitive details encrypted, you can paste an ASCII-armored GPG-encrypted message into the report.
-
-> TODO: Add maintainer GPG public key / fingerprint here if you want to support this.
-
-Include:
-- Steps to reproduce
-- Impact
-- Any proof-of-concept details
-
 ## Supported versions
 Security fixes are applied to the latest released version first.
