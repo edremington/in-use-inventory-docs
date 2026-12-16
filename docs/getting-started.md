@@ -15,9 +15,8 @@ In-Use-Inventory helps you track items you own, where they are stored, and when 
 2. Add a few items via scan (UPC) or manual entry.
 3. Put an item “In Use” so you can see the end-to-end flow.
 
-## Family sharing / data sharing (high level)
-The app is designed so that:
-- Data intended for sharing is only accessible to people who have accepted the app’s share (the “family share” / shared group).
-- People outside the share should not receive shared data.
+## Family sharing and public products
 
-See docs/troubleshooting.md for share acceptance issues and how to confirm you’re viewing shared data.
+Invite people to access your shared inventory. See [Troubleshooting](troubleshooting.md) for help accepting an invitation.
+
+Item entry and restocking automatically check supported barcodes against the public catalog. When a product is missing and submissions are available, you can offer it for review. Contributions default to off. You can change the default under **Item Maintenance → Public catalog** and override it on each new item. Review the description and thumbnail before saving because approved details can become public. See [Privacy](privacy.md).
